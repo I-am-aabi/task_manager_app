@@ -33,12 +33,13 @@ class TaskListScreen extends StatelessWidget {
           const SizedBox(width: 8),
           IconButton(
             icon: Icon(
-              themeProvider.isDarkMode
+              themeProvider.isDarkMode(context)
                   ? Icons.light_mode_rounded
                   : Icons.dark_mode_rounded,
             ),
             tooltip: 'Toggle Theme',
-            onPressed: () => themeProvider.toggleTheme(!themeProvider.isDarkMode),
+            onPressed: () =>
+                themeProvider.toggleTheme(!themeProvider.isDarkMode(context)),
           ),
           const SizedBox(width: 8),
         ],
